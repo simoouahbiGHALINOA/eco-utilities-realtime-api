@@ -55,3 +55,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-utilities-realtime-api) | [README](https://github.com/simoouahbiGHALINOA/eco-utilities-realtime-api#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-utilities-realtime-api/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Utilities Realtime Api** - ECO-SYS Utilities project focused on real-time API services, maintained in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-utilities-realtime-api/](https://simoouahbighalinoa.github.io/eco-utilities-realtime-api/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
